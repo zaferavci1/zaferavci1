@@ -11,6 +11,8 @@
 
 <p align="center">
   <a href="http://zaferavci.me"><b>zaferavci.me</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://contra.com/zafer_avci_ura492ms">Contra</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://dev.to/zaferavci1">Dev.to</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/zaferavci/">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:zaferavci89@gmail.com">zaferavci89@gmail.com</a>
 </p>
@@ -27,7 +29,7 @@ I pick the stack per problem: **TypeScript and Next.js** for web platforms, **Py
 - **AI order agent.** A LangGraph workflow that reads order emails, extracts and checks them with an LLM against SQL data, waits for a human approval, then writes the order into the Netsis ERP.
 - **Screen recording & RMM platform.** Windows agent, WebSocket ingest, FFmpeg job worker and an admin panel, run on-premise.
 - **Quote & invoice system for a Swiss company.** Swiss QR-bills, German PDF documents, Turkish UI. Next.js, Prisma, PostgreSQL.
-- **Programmatic video engine.** Remotion + React scenes rendered from JSON scripts, for long-form explainer videos.
+- **Programmatic 3D video engine.** Remotion 4 + React Three Fiber (Three.js) + `whisper.cpp` + FFmpeg (`-16 LUFS`) pipeline rendered from JSON scripts on headless Linux — see the [Linux Vulkan vs. Apple M3 benchmark](https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8) or grab the [ready-to-run Starter Kit ($49)](https://buy.polar.sh/polar_cl_MVghlNCnZ4YaAe7kCNXcRxjFLNHQSLiUWWrq80hxQim).
 
 ## Selected projects
 
